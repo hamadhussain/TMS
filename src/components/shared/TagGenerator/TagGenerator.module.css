@@ -1,0 +1,28 @@
+.container {
+  margin-top: 1rem;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 0.25rem;
+  flex-wrap: wrap;
+  width: 100%;
+  padding: 0.5rem;
+  background: var(--clr-bg-default);
+  border: 1px solid var(--clr-border-opacity);
+  border-radius: var(--br-small);
+}
+
+.container:focus-within {
+  border-color: var(--clr-primary-main);
+  transition: border-color var(--transition-default);
+}
+
+.input {
+  padding-left: 0.25rem;
+  border: none;
+  background: var(--clr-trasparent);
+}
+
+.tag_badge {
+  border-radius: 3px;
+}

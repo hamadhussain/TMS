@@ -1,0 +1,66 @@
+.input_group:first-child {
+  margin-bottom: 1.25rem;
+}
+
+.input_group:nth-child(2) {
+  margin-bottom: 0.75rem;
+}
+
+.input_group label,
+.input_group span {
+  color: var(--clr-text-primary);
+  transition: color var(--transition-default);
+}
+
+.input_group:focus-within label,
+.input_group:focus-within span {
+  color: var(--clr-primary-main);
+  transition: color var(--transition-default);
+}
+
+.input_group label {
+  display: block;
+  color: var(--clr-text-primary);
+}
+
+.form_input {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-width: 1px;
+  border-style: solid;
+  border-color: var(--clr-border-dark);
+  border-radius: var(--br-small);
+  margin-top: 0.5rem;
+  padding: .75rem;
+}
+
+.form_input:focus-within {
+  border-color: var(--clr-primary-light);
+  transition: border-color var(--transition-default);
+}
+
+.form_input input {
+  width: 100%;
+  padding: 0 0.5rem 0 0;
+  border: none;
+  background: var(--clr-trasparent);
+}
+
+.form_input span {
+  color: var(--clr-text-primary);
+}
+
+/* Field error state */
+.input_group.error .error_text {
+  color: var(--clr-error-light);
+  margin-top: .25rem;
+}
+
+.input_group.error span {
+  color: var(--clr-error-light);
+}
+
+.input_group.error .form_input {
+  border-color: var(--clr-error-light);
+}

@@ -1,0 +1,29 @@
+.task_header,
+.task_footer,
+.task_stat,
+.task_badges_container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.task_stat {
+  gap: 4px;
+  font-size: var(--fs-small);
+}
+
+.task_item_card {
+  padding: 1rem 1.35rem;
+}
+
+.task_body {
+  padding: 0.55rem 0;
+}
+
+.task_footer {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 1rem;
+}

@@ -1,0 +1,65 @@
+.project_card {
+  grid-column-end: span 4;
+}
+
+.project_header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.project_title {
+  padding: 0 0 1rem 0;
+}
+
+.project_tasks_stat {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.project_options {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  margin-right: -10px;
+}
+
+.project_options_btn {
+  text-align: left;
+}
+
+.project_progress {
+  margin-top: 1rem;
+}
+
+.project_tasks {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5rem;
+
+}
+
+.divider {
+  margin: 1rem 0;
+  flex-shrink: 0;
+  border-width: 0px 0px thin;
+  border-style: solid;
+  border-color: var(--clr-border-light);
+}
+
+/* Media queries */
+@media (max-width: 900px) {
+  .project_card {
+    grid-column-end: span 6;
+  }
+}
+
+@media (max-width: 600px) {
+  .project_card {
+    grid-column-end: span 12;
+  }
+}

@@ -1,0 +1,44 @@
+.main {
+  width: 100%;
+}
+
+.title {
+  font-size: 1.5rem;
+  line-height: 1.5;
+  color: var(--clr-text-primary);
+}
+
+.lead {
+  font-size: var(--fs-body);
+}
+
+.logo_container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.form {
+  width: 100%;
+  margin: 2rem 0 0 0;
+}
+
+.form label,
+.form span {
+  color: var(--clr-text-secondary);
+}
+
+.form a {
+  color: var(--clr-primary-main);
+}
+
+.form a:hover {
+  color: var(--clr-primary-main);
+  text-decoration: underline;
+}
+/* Media queries */
+@media (max-width: 600px) {
+  .title {
+    font-size: 1.5rem;
+  }
+}

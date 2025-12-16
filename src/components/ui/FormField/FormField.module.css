@@ -1,0 +1,64 @@
+.input_group {
+  margin-bottom: 1.5rem;
+}
+
+.input_group:focus-within label,
+.input_group:focus-within span {
+  color: var(--clr-primary-main);
+  transition: color var(--transition-default);
+}
+
+.input_group label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+  color: var(--clr-text-primary);
+}
+
+.form_input {
+  border: 1px solid var(--clr-border-opacity);
+  border-radius: var(--br-small);
+  background: var(--clr-bg-default);
+}
+
+.form_input:focus-within {
+  border-color: var(--clr-primary-main);
+  transition: border-color var(--transition-default);
+}
+
+.form_input input,
+.form_input textarea {
+  width: 100%;
+  padding: 0.75rem;
+  border: none;
+  background: var(--clr-trasparent);
+}
+
+.form_input textarea {
+  resize: none;
+  font-family: inherit;
+}
+
+.form_input textarea:focus {
+  outline: none;
+}
+
+.form_input span {
+  color: var(--clr-text-primary);
+}
+
+/* Field error state */
+.form_input.error,
+.form_input.error:focus-within {
+  border-color: var(--clr-error-main);
+}
+
+.form_input.error span {
+  color: var(--clr-error-main);
+}
+
+.input_group .error {
+  color: var(--clr-error-main);
+  font-size: var(--fs-small);
+  margin-top: .25rem;
+}

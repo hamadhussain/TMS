@@ -1,0 +1,23 @@
+.main {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  z-index: 100;
+  width: 100%;
+  /* background: rgba(14, 19, 32, 0.747); */
+  background: var(--clr-mobilebar);
+  backdrop-filter: blur(15px);
+  transform: translateY(0);
+  transition: transform var(--transition-default), opacity var(--transition-default);
+  opacity: 1;
+}
+
+.visible {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+.hidden {
+  transform: translateY(100%);
+  opacity: 0;
+}

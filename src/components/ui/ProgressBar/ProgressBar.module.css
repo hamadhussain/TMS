@@ -1,0 +1,26 @@
+.main {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+  width: 100%;
+}
+
+.container {
+  height: 7px;
+  width: 100%;
+  background: var(--clr-primary-opacity);
+  border-radius: var(--br-small);
+}
+
+.filler {
+  height: 100%;
+  border-radius: inherit;
+  background: var(--clr-primary-light);
+}
+
+.label {
+  font-size: var(--fs-small);
+  color: var(--clr-text-secondary);
+}
+

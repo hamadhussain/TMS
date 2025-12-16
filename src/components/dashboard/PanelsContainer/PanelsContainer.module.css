@@ -1,0 +1,24 @@
+.panels_container {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  height: 100%;
+  gap: 22px;
+  margin-top: 36px;
+}
+
+.col_left,
+.col_right {
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+}
+
+/* Media queries */
+@media (max-width: 955px) {
+  .panels_container {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    gap: 36px;
+  }
+}

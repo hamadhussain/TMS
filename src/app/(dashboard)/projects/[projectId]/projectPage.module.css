@@ -1,0 +1,132 @@
+.header {
+  padding-bottom: 1rem;
+  width: 100%;
+  color: var(--clr-text-primary);
+}
+
+.header_container,
+.project_title,
+.board_options,
+.board_view {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.header_container {
+  align-items: flex-end;
+}
+
+.project_title,
+.project_options {
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-end;
+  gap: 0.75rem;
+}
+
+.project_options {
+  gap: 0;
+}
+
+.header_container h2 {
+  font-size: 1.75rem;
+}
+
+.header_container_col_right {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.board_options {
+  padding: 0 0 1rem 0;
+  margin-bottom: 0.5rem;
+  align-items: flex-start;
+  /* border-bottom: 1px solid var(--clr-border-dark); */
+}
+.container {
+  height: 100%;
+  margin-top: 1rem;
+}
+
+.container.list_view .add_task_btn {
+  min-height: 200px;
+}
+
+.view_select {
+  margin-left: 0.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.view_btn {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 4px;
+  cursor: pointer;
+  padding: 0.25rem 0.5rem;
+  border-radius: var(--br-small);
+  border: 1px solid var(--clr-border-dark);
+  transition: background var(--transition-default);
+}
+
+.view_btn:hover {
+  background: rgba(95, 116, 141, 0.137);
+}
+
+.view_btn.active:hover,
+.view_btn.active,
+.view_btn.active:hover span,
+.view_btn.active span {
+  color: var(--clr-primary-light);
+}
+
+.view_btn.active:hover,
+.view_btn.active {
+  background: var(--clr-primary-opacity);
+  border-color: var(--clr-primary-main);
+}
+
+.progressbar {
+  width: 300px;
+}
+
+@media (max-width: 600px) {
+  .create_project_card {
+    grid-column-end: span 12;
+  }
+
+  .progressbar {
+    width: 100%;
+    margin-top: 0.5rem;
+  }
+
+  .container {
+    margin-top: 0;
+  }
+
+  .header_container {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+
+  .header_container_col_left,
+  .header_container_col_right {
+    width: 100%;
+  }
+
+  .project_title {
+    justify-content: space-between;
+  }
+  /* .header {
+    padding-bottom: 0;
+    justify-content: flex-start;
+    gap: 0;
+  } */
+}

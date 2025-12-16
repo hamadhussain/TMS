@@ -1,0 +1,224 @@
+:root[theme="dark"] {
+  /* Primary */
+  /* --clr-primary-main: #0783ff; */
+  --clr-primary-main: #2599ef;
+  --clr-primary-light: #2599ef;
+  /* #56b2f4 for light */
+  --clr-primary-dark: #196ba7;
+  --clr-primary-opacity: #1d65ac2b;
+
+  /* Error */
+  --clr-error-main: #ef5350;
+  --clr-error-light: #e57373;
+  /* --clr-error-dark: #d32f2f; */
+  --clr-error-dark: #ed4c5c;
+  --clr-error-opacity: #ff6b9333;
+  
+
+  /* Warning */
+  --clr-warning-main: #f7b34c;
+  --clr-warning-light: #ffcc80;
+  --clr-warning-dark: #ffbf00;
+  --clr-warning-opacity: #fbcf682b;
+
+  /* Success */
+  --clr-success-main: #32b899;
+  --clr-success-light: #56e3c2;
+  --clr-success-dark: #1f3e3e;
+  --clr-success-opacity: #1f3e3e;
+
+  /* Text */
+  --clr-text-primary: #fdfdfd;
+  --clr-text-secondary: #b0b8c4;
+  --clr-text-opacity: #b9c2cc5a;
+  --clr-muted: #6b7a90;
+
+  /* Background */
+  --clr-bg-default: #0e1320;
+  --clr-bg-card-primary: #151d2c;
+  --clr-bg-card-secondary: #1c2536;
+  --clr-bg-opacity: #0e1320e7;
+
+  /* Buttons */
+  --clr-btn-bg-primary: #2599ef;
+  --clr-btn-bg-hover: #046fda;
+  --clr-btn-text-primary: #ffffff;
+ ;
+
+  /* Border and Divider */
+  --clr-border-light: #252e3e;
+  --clr-border-dark: #252e3e;
+  --clr-divider-light: #ffffff14;
+  --clr-divider-dark: #282d31;
+  --clr-border-opacity: #252e3e2d;
+
+  /* Disabled */
+  --clr-disabled-main: #a0a8b1;
+  --clr-disabled-light: #858a91;
+  --clr-disabled-dark: #2b313a;
+  --clr-disabled-opacity: #464e57ac;
+
+  /* Scrollbar */
+  --clr-scrollbar-track: #171c24;
+  --clr-scrollbar-thumb: #71787c;
+  --clr-scrollbar-thumb-hover: #535659;
+
+  /* Mobile bar */
+  --clr-mobilebar: #0e1320be;
+
+  --clr-trasparent: #00000000;
+
+  /* Task Status */
+  --clr-task-pending-bg: #ff977733;
+  --clr-task-pending-text: #ffa488;
+  --clr-task-in-progress-bg: #a798ff33;
+  --clr-task-in-progress-text: #bcb0ff;
+  /* --clr-task-completed-bg: #1F3E3E;
+  --clr-task-completed-text: #56e3c2; */
+  --clr-task-completed-bg: #2499ef33;
+  --clr-task-completed-text: #56b2f4;
+  --clr-task-due-bg: #ff6b9333;
+  --clr-task-due-text: #ff6b93;
+}
+
+:root[theme="light"] {
+  /* Primary */
+
+  --clr-primary-main: #2599ef;
+  --clr-primary-light: #2599ef;
+  --clr-primary-dark: #196ba7;
+  --clr-primary-opacity: #ebf5ff;
+
+  /* Error */
+  --clr-error-main: #ef5350;
+  --clr-error-light: #e57373;
+  --clr-error-dark: #d32f2f;
+  --clr-error-opacity: #ff6b9333;
+
+  /* Warning */
+  --clr-warning-main: #f7b34c;
+  --clr-warning-light: #ffcc80;
+  --clr-warning-dark: #ffbf00;
+  --clr-warning-opacity: #fbcf6837;
+
+  /* Success */
+  --clr-success-main: #32b899;
+  --clr-success-light: #11d1b7;
+  --clr-success-dark: #1f3e3e;
+  --clr-success-opacity: #dbf8f4;
+
+  /* Text */
+  --clr-text-primary: #262626;
+  --clr-text-secondary: #535353;
+  --clr-text-opacity: #aeb7c0;
+  --clr-muted: #6b7a90;
+  --clr-text-contrast: #ffffff;
+
+  /* Background */
+  /* --clr-bg-default: #f6f7fb; */
+  /* --clr-bg-default: #f1f2f6; */
+  --clr-bg-default: #FAFAFB;
+  /* #f7f8ff */
+  --clr-bg-card-primary: #fcfcfc;
+  --clr-bg-card-secondary: #0000000a;
+  --clr-bg-opacity: #fafafbb2;
+
+  /* Border and Divider */
+  --clr-border-light: #dfe2e8;
+  --clr-border-dark: #dfe2e8;
+  --clr-divider-light: #dfe2e8;
+  --clr-divider-dark: #282d31;
+  --clr-border-opacity: #c2cbd4d7;
+
+  /* Buttons */
+  --clr-btn-bg-primary: #2599ef;
+  --clr-btn-bg-hover: #046fda;
+  --clr-btn-text-primary: #ffffff;
+
+  /* Disabled */
+  --clr-disabled-main: #7c8289;
+  --clr-disabled-light: #858a91;
+  --clr-disabled-dark: #2b313a;
+  --clr-disabled-opacity: #2b313a1e;
+
+  /* Scrollbar */
+  --clr-scrollbar-track: #dddddd;
+  --clr-scrollbar-thumb: #b3b5b8;
+  --clr-scrollbar-thumb-hover: #535659;
+  --clr-trasparent: #00000000;
+
+  /* Mobile bar */
+  --clr-mobilebar: #fcfcfc7e;
+
+  /* Task Status */
+  --clr-task-pending-bg: #ff977733;
+  --clr-task-pending-text: #ffa488;
+  --clr-task-in-progress-bg: #a798ff33;
+  --clr-task-in-progress-text: #a798ff;
+  /* --clr-task-completed-bg: #1F3E3E;
+  --clr-task-completed-text: #56e3c2; */
+  --clr-task-completed-bg: #e2f1ff;
+  --clr-task-completed-text: #56b2f4;
+  --clr-task-due-bg: #ff6b9333;
+  --clr-task-due-text: #ff6b93;
+}
+
+/* MOST RECENT BEFORE THEME CHANGES 02/26/2024 */
+/* :root[theme="dark"] {
+  --clr-primary-main: #2499EF;
+  --clr-primary-light: #56b2f4;
+  --clr-primary-dark: #196ba7;
+  --clr-primary-opacity: rgba(36, 153, 239, 0.2);
+
+  --clr-error-main: #EF5350;
+  --clr-error-light: #E57373;
+  --clr-error-dark: #d32f2f;
+  --clr-error-opacity: rgba(255, 107, 147, 0.2);
+
+  --clr-warning-main: #f7b34c;
+  --clr-warning-light: #FFCC80;
+  --clr-warning-dark: #ffbf00;
+  --clr-warning-opacity: rgba(251, 207, 104, 0.17);
+
+  --clr-success-main: #32b899; 
+  --clr-success-light: #56e3c2; 
+  --clr-success-dark: #1f3e3e;
+  --clr-success-opacity: #1F3E3E; 
+
+  --clr-text-main: #b9c2cc;
+  --clr-text-light: #fafafa;
+  --clr-text-dark: #8A8C92;
+
+  --clr-bg-default: rgb(14, 19, 32);
+  --clr-bg-card-main: rgb(28, 37, 54);
+  --clr-bg-card-light: rgb(37, 46, 62);
+  --clr-bg-card-dark: rgb(21, 29, 44);
+
+  --clr-border-light: rgba(255, 255, 255, 0.08);
+  --clr-border-dark: #383f44;
+  --clr-divider-light: rgba(255, 255, 255, 0.08);
+  --clr-divider-dark: #282d31;
+
+  --clr-disabled-main: #8A8C92;
+  --clr-disabled-light: #858a91;
+  --clr-disabled-dark: #2b313a;
+
+  --clr-scrollbar-track: #171C24;
+  --clr-scrollbar-thumb: #71787c;
+  --clr-scrollbar-thumb-hover: #535659;
+
+  --clr-trasparent: #00000000;
+
+  --clr-task-pending-bg: rgba(255, 151, 119, 0.2);
+  --clr-task-pending-text: rgb(255, 164, 136);
+  --clr-task-in-progress-bg: rgba(167, 152, 255, 0.2);
+  --clr-task-in-progress-text: rgb(188, 176, 255);
+
+  --clr-task-completed-bg: #1F3E3E;
+  --clr-task-completed-text: #56e3c2; 
+
+   --clr-task-completed-bg: #193348d3;
+  --clr-task-completed-text: #56b2f4;
+  --clr-task-due-bg: rgba(255, 107, 147, 0.2);
+  --clr-task-due-text: rgb(255, 107, 147);
+} */

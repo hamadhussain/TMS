@@ -1,0 +1,9 @@
+.customFc {
+  font-size: 1rem !important;
+}
+
+.today {
+  background-color: var(--clr-primary-main);
+  color: var(--clr-text-primary);
+  border: 1px solid var(--clr-primary-main);
+}

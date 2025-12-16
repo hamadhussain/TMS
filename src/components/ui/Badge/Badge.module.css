@@ -1,0 +1,66 @@
+.badge {
+  padding: 0.25rem 0.55rem;
+  display: inline-flex;
+  align-items: center;
+  font-size: var(--fs-small);
+  border-radius: var(--br-small);
+  white-space: nowrap;
+  line-height: 1;
+  text-transform: capitalize;
+}
+
+/* Pill variant */
+.badge.pill,
+.badge.pill.outlined {
+  border-radius: 20px;
+  padding: 0.30rem 0.65rem;
+}
+
+.badge.outlined {
+  border: 1px solid var(--clr-border-dark);
+}
+
+/* Bagde Colors */
+.badge.primary {
+  background-color: var(--clr-primary-opacity);
+  color: var(--clr-primary-light);
+}
+
+.badge.primary.outlined {
+  border-color: var(--clr-primary-main);
+}
+
+.badge.pending {
+  background-color: var(--clr-task-pending-bg);
+  color: var(--clr-task-pending-text);
+}
+
+.badge.in_progress {
+  background-color: var(--clr-task-in-progress-bg);
+  color: var(--clr-task-in-progress-text);
+}
+
+.badge.completed {
+  background-color: var(--clr-task-completed-bg);
+  color: var(--clr-task-completed-text);
+}
+
+.badge.warning {
+  background-color: var(--clr-warning-opacity);
+  color: var(--clr-warning-dark);
+}
+
+.badge.error {
+  background-color: var(--clr-error-opacity);
+  color: var(--clr-error-light);
+}
+
+.badge.success {
+  background: var(--clr-success-opacity);
+  color: var(--clr-success-light);
+}
+
+.badge.disabled {
+  background: var(--clr-disabled-opacity);
+  color: var(--clr-disabled-main);
+}

@@ -1,0 +1,66 @@
+.stat {
+  cursor: pointer;
+}
+
+.stat_title {
+  font-size: var(--fs-body);
+  color: var(--clr-text-secondary);
+}
+
+.stat_content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 1rem;
+}
+
+.stat_number {
+  font-size: 3rem;
+  font-weight: 700;
+  color: var(--clr-text-primary);
+}
+
+.stat_icon_container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 55px;
+  height: 55px;
+  border-radius: var(--br-full);
+}
+
+.stat_icon {
+  font-size: 27px;
+}
+
+.stat_icon_container.due_today {
+  background: var(--clr-task-due-bg);
+}
+
+.stat_icon_container.due_today span {
+  color: var(--clr-task-due-text);
+}
+
+.stat_icon_container.pending {
+  background: var(--clr-task-pending-bg);
+}
+
+.stat_icon_container.pending span {
+  color: var(--clr-task-pending-text);
+}
+
+.stat_icon_container.in_progress {
+  background: var(--clr-task-in-progress-bg);
+}
+
+.stat_icon_container.in_progress span {
+   color: var(--clr-task-in-progress-text);
+}
+
+.stat_icon_container.completed {
+  background: var(--clr-task-completed-bg);
+}
+
+.stat_icon_container.completed span {
+  color: var(--clr-task-completed-text);
+}

@@ -1,0 +1,59 @@
+.select_group {
+  margin-bottom: 1.5rem;
+  width: 100%;
+  position: relative;
+}
+
+.select_group:focus-within label,
+.select_group:focus-within span {
+  color: var(--clr-primary-main);
+  transition: color var(--transition-default);
+}
+
+.select_group label {
+  display: block;
+  margin-bottom: .5rem;
+  font-weight: 500;
+  color: var(--clr-text-primary);
+}
+
+.select_input_container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+  background: var(--clr-bg-default);
+  cursor: pointer;
+  border: 1px solid var(--clr-border-opacity);
+  border-radius: var(--br-small);
+}
+
+.select_input_container:focus-within {
+  border-color: var(--clr-primary-main);
+  transition: border-color  var(--transition-default);
+}
+
+.select_input {
+  width: 100%;
+  appearance: none;
+  padding: .75rem;
+  border: 0;
+ background: var(--clr-bg-default);
+  cursor: pointer;
+  text-transform: capitalize;
+  border-radius: var(--br-small);
+}
+
+.select_input:focus {
+  outline: none;
+}
+
+.select_icon_btn {
+  color: var(--clr-text-primary);
+}
+
+.select_group .error {
+  color: var(--clr-error-main);
+  font-size: var(--fs-small);
+  margin-top: .25rem;
+}
